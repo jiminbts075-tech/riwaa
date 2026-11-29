@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>رِواء | مكتبة اللغة العربية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#241811;--wood:#382317;--wood2:#563722;--paper:#f4ead8;--paper2:#fffaf0;--gold:#c69a55;--gold2:#e0bd7e;--muted:#897967;--line:#dfcfb7;--green:#526b4c;--red:#a34d3f;--shadow:0 16px 45px #24170e18}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Tajawal,sans-serif;line-height:1.8}button,input{font:inherit}button{cursor:pointer;border:0}.topbar{position:sticky;top:0;z-index:50;background:#241811f2;color:#f9efdf;display:flex;align-items:center;justify-content:space-between;padding:10px 6%;box-shadow:0 4px 18px #0003;backdrop-filter:blur(12px)}.brand{font:700 34px Amiri;color:var(--gold2);line-height:1}.brand small{display:block;font:500 9px Tajawal;letter-spacing:4px;text-align:center;color:#d6c2a4;margin-top:2px}.nav{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.nav button{background:transparent;color:#f5ead8;padding:8px 13px;border-radius:3px;font-size:14px}.nav button:hover,.nav button.active{background:#ffffff17;color:var(--gold2)}.page{display:none;min-height:70vh}.page.active{display:block;animation:fade .35s ease}@keyframes fade{from{opacity:.3;transform:translateY(7px)}to{opacity:1;transform:none}}
+.hero{min-height:620px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:38px;padding:70px 8%;color:#fff4e3;background:linear-gradient(90deg,#1c120de8,#24170dcc),url('https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1800&q=90') center/cover}.hero-copy{max-width:620px}.eyebrow{color:var(--gold2);letter-spacing:2px;font-weight:700;font-size:13px}.hero h1{font:700 clamp(42px,5.5vw,70px)/1.35 Amiri;margin:15px 0}.hero h1 span{color:var(--gold2)}.hero p{font-size:18px;color:#e7d9c5;max-width:550px}.hero-quote{border-right:2px solid var(--gold);padding:12px 18px;margin:28px 0;color:#e9d7bd;font:24px Amiri}.hero-art{min-height:390px;display:flex;align-items:end;justify-content:center}.hero-art img{width:min(100%,520px);height:390px;object-fit:cover;border:8px solid #6e4b2c;box-shadow:0 25px 60px #0008;filter:sepia(.18)}.btn{background:var(--gold);color:#25180f;padding:12px 23px;border-radius:3px;font-weight:800;transition:.2s}.btn:hover{background:var(--gold2);transform:translateY(-2px)}.btn.outline{background:transparent;border:1px solid var(--gold);color:var(--gold2)}.btn.dark{background:var(--wood);color:#fff0d8}.btn.small{padding:8px 15px;font-size:13px}.section{padding:65px 8%}.section.dark{background:var(--wood);color:#f5ead8}.heading{text-align:center;margin:0 auto 38px;max-width:760px}.heading .eyebrow{display:block}.heading h2{font:700 42px Amiri;margin:5px 0;color:var(--wood)}.dark .heading h2{color:#f5ead8}.heading p{color:var(--muted);margin:0}.dark .heading p{color:#c8b69d}.intro{max-width:850px;text-align:center;margin:auto;font-size:18px;color:#6e5e4d}.feature-grid,.book-grid,.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:22px}.feature{background:var(--paper2);padding:27px;border:1px solid var(--line);box-shadow:var(--shadow);text-align:center}.feature .ico{font-size:34px}.feature h3{font:700 24px Amiri;color:var(--wood);margin:5px}.feature p{color:var(--muted);font-size:14px;margin:0}.library-top{background:linear-gradient(#26180fe8,#26180fe8),url('https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1600&q=85') center/cover;padding:60px 8%;text-align:center;color:#f8ecd8}.library-top h1{font:700 48px Amiri;margin:0}.library-top p{color:#ddc9aa}.book-grid{grid-template-columns:repeat(auto-fit,minmax(230px,1fr));max-width:1100px;margin:auto}.book-card{background:#fff9ed;padding:18px;border:1px solid var(--line);box-shadow:var(--shadow);text-align:center;transition:.25s}.book-card:hover{transform:translateY(-6px)}.cover{height:300px;max-width:220px;margin:0 auto 18px;padding:20px 14px;display:flex;flex-direction:column;justify-content:space-between;align-items:center;color:#fff3df;position:relative;overflow:hidden;box-shadow:8px 10px 18px #24170e40;border:5px double #d7b77c}.cover:before{content:"";position:absolute;inset:9px;border:1px solid #f4dba2aa;z-index:1;pointer-events:none}.cover>*{position:relative}.cover .cover-symbol{font-size:64px}.cover h3{font:700 30px/1.5 Amiri;margin:10px 0}.cover small{font-size:11px;letter-spacing:1px}
+.cover img.cover-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.cover.has-photo .cover-symbol,.cover.has-photo h3,.cover.has-photo small{display:none}
+.c1{background:linear-gradient(145deg,#5d3524,#a56e3d,#342016)}.c2{background:linear-gradient(145deg,#244d45,#547c66,#1b302b)}.c3{background:linear-gradient(145deg,#34415a,#9a754b,#242d40)}.book-card h3{font:700 26px Amiri;color:var(--wood);margin:4px}.book-card p{color:var(--muted);margin:0 0 13px;font-size:14px}.tag{display:inline-block;background:#eadcc5;color:#634a2f;padding:3px 11px;border-radius:30px;font-size:12px;margin-bottom:10px}.content{max-width:1080px;margin:auto;padding:45px 6%}.panel{background:var(--paper2);border:1px solid var(--line);box-shadow:var(--shadow);padding:28px;margin:20px 0}.detail-layout{display:grid;grid-template-columns:250px 1fr;gap:35px;align-items:center}.detail-layout .cover{width:220px}.detail-copy h1{font:700 40px Amiri;color:var(--wood);margin:0}.detail-copy p{color:#6e5e4d}.meta{padding:9px 0;border-bottom:1px solid var(--line)}.meta strong{color:#79552e}.method-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:25px}.method{padding:25px;text-align:center;background:#f3e8d5;border:1px solid var(--line)}.method .ico{font-size:38px}.method h3{font:700 24px Amiri;margin:5px;color:var(--wood)}.reader-shell{max-width:920px;margin:auto}.reader-paper{background:#fffaf0;border:1px solid #d6c3a6;box-shadow:inset 0 0 45px #9e80521a,0 12px 35px #3b28171c;padding:clamp(25px,5vw,55px);min-height:410px;position:relative}.reader-paper:before{content:"";position:absolute;inset:12px;border:1px solid #eadcc6;pointer-events:none}.reader-paper h2{font:700 32px Amiri;text-align:center;color:#69472a;position:relative}.reader-paper p{font:24px/2.25 Amiri;color:#45372b;text-align:justify;position:relative;white-space:pre-line}.reader-paper .page-no{text-align:center;color:#aa9475;font-size:13px}.reader-controls{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:18px 0;flex-wrap:wrap}.tools-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.tool{background:#fff9ed;border:1px solid var(--line);padding:22px}.tool h3{font:700 23px Amiri;color:#68472a;margin:0 0 5px}.tool input{width:100%;padding:12px;border:1px solid #d8c7ad;background:#fffdf8;margin:10px 0}.result{background:#efe3cf;padding:12px;margin-top:10px;min-height:44px;color:#59432c}.word-day{font:700 30px Amiri;color:#8a6031;text-align:center}.canvas{width:100%;height:145px;background:#fffdf8;border:1px dashed #b79b74;touch-action:none;display:block;margin:12px 0}.voice-lab{background:#2b1d14;color:#f9ecd7;padding:30px;margin-top:20px;border:1px solid #8d673d}.voice-lab h3{font:700 30px Amiri;color:var(--gold2);margin:0}.voice-lab p{color:#d7c5aa}.voice-target{font:700 27px Amiri;background:#fff8eb;color:#3b291b;padding:18px;text-align:center;margin:18px 0}.voice-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}.voice-result{background:#493322;padding:14px;margin-top:14px;min-height:48px}.status{font-size:13px;color:#d8c5a8;margin-top:10px}.video-stage{background:#1e1711;color:#fff3df;min-height:400px;padding:35px;display:flex;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden}.scene{max-width:700px}.scene .scene-art{font-size:90px;filter:drop-shadow(0 12px 10px #0005)}.scene h2{font:700 38px Amiri;color:#e4bd7d}.scene p{font:23px/2 Amiri}.scene-controls{display:flex;justify-content:center;gap:12px;margin:18px}.quiz-card{max-width:800px;margin:auto;text-align:center}.character{font-size:65px}.question{font:700 28px Amiri;color:var(--wood);margin:12px}.choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:25px 0}.choice{padding:13px;background:#eee1cc;border:1px solid #d7c3a4;color:#3c2a1c}.choice:hover{background:#dfc79f}.choice.correct{background:#dce8d5;border-color:#75926b}.choice.wrong{background:#f2d9d2;border-color:#b86b5e}.feedback{min-height:55px;padding:12px;font-weight:700}.stats .stat{background:#fff9ed;padding:22px;text-align:center;border:1px solid var(--line)}.stat strong{display:block;font-size:34px;color:#916735}.progress{height:12px;background:#e3d5c0;margin:15px 0;border-radius:30px;overflow:hidden}.progress span{display:block;height:100%;width:0;background:var(--gold);transition:.3s}.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{background:#eadcc5;color:#62492f;padding:5px 12px;border-radius:25px;font-size:13px}.notice{font-size:12px;color:#8b7b68}.footer{background:#20150f;color:#d9c7ab;text-align:center;padding:30px}.footer .brand{display:inline-block;margin-bottom:12px}.back{margin-bottom:20px}.hidden{display:none!important}
+@media(max-width:760px){.topbar{flex-direction:column;gap:10px;padding:12px 4%}.nav{justify-content:center;gap:3px}.nav button{font-size:12px;padding:7px}.hero{grid-template-columns:1fr;padding:55px 7%;min-height:auto}.hero-art img{height:260px}.detail-layout{grid-template-columns:1fr;text-align:center}.method-grid,.tools-grid{grid-template-columns:1fr}.section{padding:48px 6%}.reader-paper p{font-size:21px}.reader-controls{flex-wrap:wrap}.library-top h1{font-size:39px}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">رِواء<small>RIWAA</small></div>
+  <nav class="nav">
+    <button onclick="showPage('home')" class="active" data-nav="home">الرئيسية</button>
+    <button onclick="showPage('library')" data-nav="library">المكتبة</button>
+    <button onclick="showPage('dashboard')" data-nav="dashboard">إنجازاتي</button>
+    <button onclick="showPage('about')" data-nav="about">عن رِواء</button>
+  </nav>
+</header>
+
+<main>
+<div id="home" class="page active">
+  <section class="hero">
+    <div class="hero-copy">
+      <span class="eyebrow">مكتبة تفتح لك أبواب اللغة</span>
+      <h1>كل حكاية بداية،<br>وكل كلمة <span>عالم جديد.</span></h1>
+      <p>مرحبًا بك في رِواء؛ مساحة رقمية يتعلّم فيها الناطقون بغير العربية من خلال القصص، والاستماع، والكتابة، والتدرّب على النطق خطوةً بعد خطوة.</p>
+      <div class="hero-quote">«اقرأ الحكاية، واكتشف اللغة التي تسكنها»</div>
+      <button class="btn" onclick="showPage('library')">اكتشف عالم رِواء ←</button>
+      <button class="btn outline" onclick="showPage('about')">تعرّف علينا</button>
+    </div>
+    <div class="hero-art"><img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1200&q=90" alt="مكتبة كتب دافئة"></div>
+  </section>
+  <section class="section">
+    <div class="heading"><span class="eyebrow">تجربة تتجاوز القراءة</span><h2>تعلّم العربية من أبواب مختلفة</h2><p>كل أداة في رِواء تساعدك على استخدام اللغة، لا حفظها فقط.</p></div>
+    <div class="feature-grid">
+      <article class="feature"><div class="ico">📚</div><h3>مكتبة قصص هادفة</h3><p>حكايات أصلية بمستويات متدرجة وقيم إنسانية وثقافية.</p></article>
+      <article class="feature"><div class="ico">🗣️</div><h3>مختبر النطق</h3><p>استمع إلى الجملة، سجّل قراءتك، وقارن الكلمات التي تعرّف عليها النظام.</p></article>
+      <article class="feature"><div class="ico">✍️</div><h3>تدريب الكتابة</h3><p>تدرّب على رسم الكلمات والحروف بيدك أو بالقلم.</p></article>
+      <article class="feature"><div class="ico">✨</div><h3>أنشطة تفاعلية</h3><p>أسئلة تتدرج في الصعوبة وفق مستوى القصة.</p></article>
+    </div>
+  </section>
+  <section class="section dark">
+    <div class="heading"><span class="eyebrow">فلسفتنا</span><h2>اللغة تُكتسب بالممارسة</h2><p>نقرأ لنفهم، ونستمع لنميّز الأصوات، ونتحدث لنستخدم ما تعلمناه.</p></div>
+    <p class="intro" style="color:#e0d0b8">رِواء ليست رفوفًا من الكلمات فحسب؛ إنها رحلة تجمع بين المعرفة والمتعة، وتمنح المتعلم فرصة للتقدم وفق مستواه وسرعته.</p>
+    <div style="text-align:center;margin-top:25px"><button class="btn" onclick="showPage('library')">ابدأ رحلتك الآن</button></div>
+  </section>
+</div>
+
+<div id="library" class="page">
+  <div class="library-top"><span class="eyebrow">اختر حكايتك القادمة</span><h1>مكتبة رِواء</h1><p>ثلاث حكايات، وثلاث رحلات لاكتشاف اللغة والقيم والثقافة.</p></div>
+  <section class="section">
+    <div class="book-grid" id="bookGrid"></div>
+  </section>
+</div>
+
+<div id="details" class="page"><section class="content">
+  <button class="btn dark small back" onclick="showPage('library')">→ العودة إلى المكتبة</button>
+  <div class="panel detail-layout">
+    <div id="detailCover" class="cover c1"></div>
+    <div class="detail-copy"><span class="eyebrow">بطاقة الكتاب</span><h1 id="detailTitle"></h1><p id="detailDesc"></p><div class="meta"><strong>المستوى: </strong><span id="detailLevel"></span></div><div class="meta"><strong>المهارات: </strong><span id="detailSkills"></span></div><div class="meta"><strong>هدف القصة: </strong><span id="detailGoal"></span></div><div class="meta"><strong>عدد الصفحات: </strong><span id="detailPages"></span></div></div>
+  </div>
+  <div class="heading"><h2>كيف تود أن تعيش الحكاية؟</h2><p>اختر الطريقة التي تناسبك، ويمكنك العودة إلى أي نشاط في أي وقت.</p></div>
+  <div class="method-grid">
+    <div class="method"><div class="ico">📖</div><h3>اقرأ الكتاب</h3><p>اقرأ صفحات القصة، واستكشف معاني الكلمات، وتدرّب على كتابتها ونطقها.</p><button class="btn" onclick="startReading()">ابدأ القراءة</button></div>
+    <div class="method"><div class="ico">🎞️</div><h3>شاهد القصة</h3><p>شاهد مشاهد قصصية متتابعة مع تعليق صوتي، ثم اختبر فهمك للأحداث.</p><button class="btn" onclick="startVideo()">شاهد القصة</button></div>
+  </div>
+</section></div>
+
+<div id="reader" class="page"><section class="content reader-shell">
+  <button class="btn dark small back" onclick="showPage('details')">→ تفاصيل الكتاب</button>
+  <div class="heading"><span class="eyebrow">مساحة القراءة</span><h2 id="readerTitle"></h2><p>اضغط على «استمع» لسماع الصفحة، واستخدم الأدوات بعد القراءة.</p></div>
+  <div class="reader-paper"><h2 id="readerHeading"></h2><p id="readerText"></p><div class="page-no" id="pageNo"></div></div>
+  <div class="reader-controls">
+    <button class="btn dark" onclick="previousPage()">السابق</button>
+    <span id="pageCount"></span>
+    <button class="btn" onclick="nextPage()">التالي</button>
+    <button class="btn dark" onclick="speakCurrentPage()">🔊 استمع إلى الصفحة</button>
+    <button class="btn dark small" onclick="stopSpeaking()">⏹ إيقاف الصوت</button>
+  </div>
+  <div class="tools-grid">
+    <div class="tool"><h3>📖 معجم رِواء</h3><p>اكتب كلمة من القصة لتتعرف إلى معناها ومثال عليها.</p><input id="wordInput" placeholder="مثال: أمانة"><button class="btn dark" onclick="explainWord()">اشرح الكلمة</button><div class="result" id="wordResult">سيظهر شرح الكلمة هنا.</div></div>
+    <div class="tool"><h3>✍️ اكتب بيدك</h3><p>كلمة التدريب لهذا الكتاب:</p><div class="word-day" id="writingWord"></div><canvas id="writingCanvas" class="canvas"></canvas><button class="btn dark small" onclick="clearCanvas()">مسح</button> <button class="btn small" onclick="saveWriting()">أنهيت التدريب</button><div class="result" id="writingResult">اكتب الكلمة كما تراها.</div></div>
+  </div>
+  <div class="voice-lab">
+    <h3>مختبر النطق في رِواء</h3>
+    <p>استمع أولًا إلى الجملة، ثم اقرأها بصوت واضح. سيحوّل المتصفح صوتك إلى نص ويعرض الكلمات التي تعرّف عليها مقارنة بالنص المطلوب.</p>
+    <div class="voice-target" id="voiceTarget"></div>
+    <div class="voice-actions">
+      <button class="btn" onclick="speakTarget()">🔊 استمع للنطق</button>
+      <button class="btn outline" onclick="stopSpeaking()">⏹ إيقاف</button>
+      <button class="btn outline" onclick="recordReading()">🎙️ سجّل قراءتك</button>
+      <button class="btn outline" onclick="nextTarget()">جملة أخرى</button>
+    </div>
+    <div class="voice-result" id="voiceResult">ستظهر نتيجة التعرّف على قراءتك هنا.</div>
+    <div class="status" id="voiceStatus">ملاحظة: هذه نسخة تجريبية للتعرّف على الكلام، وليست تقييمًا صوتيًا دقيقًا لمخارج الحروف أو جودة النطق. قد يختلف الدعم حسب المتصفح واللغة.</div>
+  </div>
+  <div class="panel" style="text-align:center"><h3 style="font:700 26px Amiri;color:#68472a">هل انتهيت من قراءة الحكاية؟</h3><p>انتقل إلى أسئلة القصة، وستختلف الأسئلة حسب مستوى الكتاب.</p><button class="btn" onclick="startQuiz()">ابدأ التحدي التفاعلي</button> <button class="btn dark" onclick="finishBook()">أنهيت قراءة الكتاب</button></div>
+</section></div>
+
+<div id="video" class="page"><section class="content reader-shell">
+  <button class="btn dark small back" onclick="showPage('details')">→ العودة إلى تفاصيل الكتاب</button>
+  <div class="heading"><span class="eyebrow">الحكاية بالصوت والصورة</span><h2 id="videoTitle"></h2><p>مشاهد قصصية متتابعة مع تعليق صوتي. اضغط تشغيل للبدء.</p></div>
+  <div class="video-stage"><div class="scene"><div class="scene-art" id="sceneArt">📖</div><h2 id="sceneTitle"></h2><p id="sceneText"></p></div></div>
+  <div class="scene-controls"><button class="btn dark" onclick="previousScene()">السابق</button><button class="btn" id="playScenes" onclick="playScenes()">▶ تشغيل المشاهد</button><button class="btn dark" onclick="nextScene()">التالي</button></div>
+  <p class="notice" style="text-align:center">هذه معاينة قصصية متحركة داخل الموقع وليست ملف فيديو خارجيًا؛ يمكن استبدالها لاحقًا بفيديو إنتاجي مستقل.</p>
+  <div style="text-align:center"><button class="btn" onclick="startQuiz()">اختبر فهمك للقصة</button></div>
+</section></div>
+
+<div id="activity" class="page"><section class="content">
+  <div class="heading"><span class="eyebrow">تحدّي رِواء</span><h2>الشخصية تسألك!</h2><p id="quizLevel"></p></div>
+  <div class="panel quiz-card"><div class="character" id="quizCharacter">🧑🏻</div><div class="question" id="quizQuestion"></div><div class="choices" id="quizChoices"></div><div class="feedback" id="quizFeedback"></div><div><button class="btn" id="nextQuestion" onclick="nextQuestion()" disabled>السؤال التالي</button></div><p id="quizProgress" class="notice"></p></div>
+  <div style="text-align:center;margin-top:20px"><button class="btn dark" onclick="showPage('dashboard')">عرض إنجازاتي</button></div>
+</section></div>
+
+<div id="dashboard" class="page"><section class="section">
+  <div class="heading"><span class="eyebrow">كل خطوة تستحق الاحتفاء</span><h2>رحلتي التعليمية</h2><p>تابع ما أنجزته في مكتبة رِواء.</p></div>
+  <div class="stats"><div class="stat">الكتب المكتملة<strong id="completedBooks">0</strong></div><div class="stat">الأنشطة المكتملة<strong id="completedActivities">0</strong></div><div class="stat">الكلمات المتعلمة<strong id="learnedCount">0</strong></div></div>
+  <div class="panel"><h3 style="font:700 25px Amiri">تقدمك في رِواء</h3><div class="progress"><span id="progressFill"></span></div><p id="progressText">0% من رحلتك</p></div>
+  <div class="panel"><h3 style="font:700 25px Amiri">مفرداتي الجديدة</h3><div class="chips" id="learnedWords">لم تسجل كلمات بعد.</div></div>
+  <div class="panel"><h3 style="font:700 25px Amiri">كلمات للمراجعة</h3><div class="chips" id="difficultWords">لا توجد كلمات للمراجعة.</div></div>
+  <div class="panel" style="text-align:center"><h3 style="font:700 25px Amiri">رسالة رِواء لك</h3><p id="motivation">كل صفحة تقرؤها تقرّبك من عالم اللغة العربية.</p></div>
+</section></div>
+
+<div id="about" class="page"><section class="section">
+  <div class="heading"><span class="eyebrow">من نحن؟</span><h2>رِواء | RIWAA</h2><p>حكاية تعليمية تبدأ بالكلمة وتمتد إلى التواصل والثقافة.</p></div>
+  <div class="panel intro"><p><strong>رِواء</strong> منصة تعليمية رقمية مقترحة لمساعدة الطلاب الوافدين والناطقين بغير العربية على تعلم اللغة العربية من خلال القصص الرقمية والتفاعل الصوتي والأنشطة المتدرجة.</p><p>تقوم فكرتها على جعل المتعلم جزءًا من الحكاية؛ يقرأ، ويستمع، ويكتب، ويتدرّب على النطق، ثم يختبر فهمه من خلال أسئلة مرتبطة بأحداث القصة.</p><h3 style="font:700 27px Amiri;color:#68472a">رؤيتنا</h3><p>أن نجعل اللغة العربية عالمًا يستطيع كل متعلم اكتشافه والاستمتاع به.</p><h3 style="font:700 27px Amiri;color:#68472a">رسالتنا</h3><p>توفير بيئة تعليمية مشجعة تراعي اختلاف مستويات المتعلمين وتربط اللغة بمواقف الحياة والقيم والثقافة.</p></div>
+</section></div>
+</main>
+<footer class="footer"><div class="brand">رِواء<small>RIWAA</small></div><div>تعلّم العربية، وعِش حكايتها.</div><small>نموذج أولي تعليمي © 2026</small></footer>
+
+<script>
+const books={
+1:{title:"الأمانة كنز",level:"المبتدئ A1",class:"c1",art:"🗝️",img:"lost-wallet.jpg.jpg",desc:"قصة سامي الذي يجد محفظة في الحديقة، ويختار أن يعيدها إلى صاحبها رغم حاجته إلى المال.",skills:"القراءة، المفردات اليومية، التعبير عن المشاعر",goal:"ترسيخ قيمة الأمانة وتعلّم مفردات الأشياء والأماكن والمشاعر.",word:"أمانة",pages:[
+["صباح مختلف","استيقظ سامي في صباح يوم الجمعة مبكرًا. تناول فطوره مع أسرته، ثم طلب من والده أن يذهب إلى الحديقة القريبة من المنزل. كان سامي يحب اللعب هناك، ويحب أيضًا مشاهدة الطيور والأشجار. قبل أن يخرج، قالت له أمه: استمتع بوقتك يا سامي، وتذكّر دائمًا أن تحافظ على المكان نظيفًا."],
+["شيء تحت المقعد","وصل سامي إلى الحديقة، واختار مقعدًا قريبًا من شجرة كبيرة. وبينما كان يبحث عن كرته، رأى شيئًا بنيّ اللون تحت المقعد. اقترب منه، فوجد محفظة صغيرة. فتحها بحذر، فرأى فيها بعض النقود وبطاقة تحمل اسم رجل ورقم هاتفه."],
+["لحظة تفكير","نظر سامي إلى النقود وفكّر قليلًا. كان يريد شراء قصة جديدة، ولم يكن معه ما يكفي من المال. قال في نفسه: يمكنني أن أشتري القصة بهذه النقود، ولن يعرف أحد أنني وجدتها. لكنه تذكّر كلام والده: الأمانة أن نحافظ على حقوق الآخرين، حتى عندما لا يرانا أحد."],
+["القرار الصحيح","أغلق سامي المحفظة ووضعها في حقيبته حتى لا تضيع. ثم اتصل بوالده وأخبره بما وجد. قال الأب: أحسنت يا بني، سنحاول الوصول إلى صاحبها. اتصل الأب بالرقم الموجود في البطاقة، وأخبر الرجل بمكان العثور على المحفظة."],
+["عودة المحفظة","بعد قليل، وصل صاحب المحفظة إلى الحديقة. كان قلقًا لأنه يحتاج إلى البطاقة والنقود. شكر سامي ووالده كثيرًا، وقال: لقد بحثت عنها في كل مكان. ابتسم سامي وقال: هذه محفظتك، ومن حقك أن تعود إليك."],
+["الكنز الحقيقي","عاد سامي إلى البيت وهو يشعر بالسعادة. لم يشتر القصة في ذلك اليوم، لكنه تعلّم درسًا لا ينساه: المال قد ينتهي، أما الثقة والسمعة الطيبة فهما كنز كبير. وفي المساء، أهداه والده قصة جديدة تقديرًا لأمانته."]
+],targets:["الأمانة أن نحافظ على حقوق الآخرين.","وجد سامي محفظة صغيرة تحت المقعد.","عاد صاحب المحفظة وشكر سامي."]},
+2:{title:"صديق وقت الحاجة",level:"المتوسط A2",class:"c2",art:"🤝",img:"",desc:"حكاية مريم ونورة، وكيف تتحول المنافسة بينهما إلى صداقة حقيقية عندما تتعاونان في مشروع مدرسي.",skills:"الوصف، الحوار، التعبير عن الرأي، أدوات الربط",goal:"إظهار قيمة الصداقة والتعاون واحترام اختلاف القدرات.",word:"تعاون",pages:[
+["طالبتان مختلفتان","كانت مريم تحب الرسم وتصميم الملصقات، بينما كانت نورة تفضّل القراءة والبحث عن المعلومات. درست الطالبتان في الصف نفسه، لكنهما لم تتحدثا كثيرًا؛ فقد ظنت كل واحدة أن الأخرى لا تشبهها. وفي بداية الأسبوع، أعلنت المعلمة عن مشروع جماعي حول حماية البيئة."],
+["مهمة صعبة","طلبت المعلمة من كل مجموعة إعداد لوحة توعوية وعرض قصير أمام الصف. اختارت المعلمة مريم ونورة للعمل معًا. شعرت مريم بالقلق لأنها لا تعرف كيف تجمع المعلومات، أما نورة فكانت مترددة لأنها لا تجيد تنسيق الألوان والرسم."],
+["اختلاف يتحول إلى فكرة","في البداية، حاولت كل واحدة أن تنفذ المشروع بطريقتها. لم تتفقا على عنوان اللوحة ولا على ترتيب الأفكار. وبعد نقاش طويل، قالت نورة: لماذا لا نستفيد من الأشياء التي تجيدها كل واحدة منا؟ أنت بارعة في الرسم، وأنا أستطيع البحث وتنظيم المعلومات. أعجبت مريم بالفكرة ووافقت."],
+["يد واحدة","بدأت نورة تجمع معلومات موثوقة عن تقليل النفايات وإعادة التدوير، ثم كتبت أهم النقاط بلغة واضحة. صممت مريم رسومات لأشجار وسلال فرز النفايات، واختارت ألوانًا مريحة للعين. كانتا تتبادلان الملاحظات باحترام، وتعدّلان العمل كلما ظهرت فكرة أفضل."],
+["موقف غير متوقع","قبل العرض بيوم واحد، مرضت نورة ولم تستطع الحضور إلى المدرسة. شعرت مريم بالارتباك؛ فهي تعرف أن جزءًا كبيرًا من الشرح من إعداد نورة. اتصلت بها لتطمئن عليها، ثم طلبت منها أن ترسل الملاحظات التي كتبتها. شرحت نورة الأفكار عبر مكالمة قصيرة، وساعدت مريم على فهمها."],
+["نجاح بطعم الصداقة","قدمت مريم العرض بثقة، وذكرت دور نورة في إعداد المشروع. أعجبت المعلمة بتكامل العمل ووضوح الرسالة. وفي اليوم التالي، عادت نورة إلى المدرسة، فاستقبلتها مريم بابتسامة وقالت: لم يكن المشروع لينجح من دونك. أدركت الطالبتان أن الصداقة لا تعني التشابه، بل تعني أن نساند بعضنا ونقدّر ما يميز كل شخص."]
+],targets:["الصداقة الحقيقية تقوم على الاحترام والمساندة.","استفادت الطالبتان من اختلاف مهاراتهما.","نجح المشروع لأنهما تعاونتا وتقاسمتا المسؤولية."]},
+3:{title:"رحلة في عُمان",level:"المتقدم B1",class:"c3",art:"🏜️",img:"oman-days.jpg.jpg",desc:"رحلة يكتشف فيها ياسر تنوع الطبيعة العُمانية، ويتعلم أن التراث مسؤولية نحافظ عليها للأجيال القادمة.",skills:"السرد، وصف الأماكن، الاستنتاج، مفردات الثقافة والبيئة",goal:"التعرف إلى تنوع البيئة العُمانية وتعزيز احترام التراث والمحافظة عليه.",word:"تراث",pages:[
+["فكرة الرحلة","كان ياسر طالبًا جامعيًا يحب التصوير وتدوين الملاحظات. وفي إجازة قصيرة، قرر أن يزور عددًا من الأماكن في سلطنة عُمان ليعدّ تقريرًا مصورًا عن العلاقة بين الإنسان والطبيعة. لم يكن يريد التقاط الصور الجميلة فقط؛ بل أراد أن يفهم كيف تشكل البيئة حياة الناس وعاداتهم."],
+["بين الجبل والقرية","بدأ رحلته إلى إحدى القرى الجبلية. لفت انتباهه تدرّج البيوت الحجرية على سفح الجبل، والممرات الضيقة التي تربط بينها. التقى برجل مسنّ كان يعتني بحديقة صغيرة، فسأله عن طريقة وصول الماء إلى المزروعات. شرح الرجل أهمية الأفلاج، وكيف اعتمد الناس عليها في توزيع المياه منذ زمن بعيد."],
+["حكاية الماء","تأمل ياسر مجرى الفلج، ولاحظ أن الماء يتحرك بهدوء بين الحقول. قال الرجل: لم يكن الفلج مجرد وسيلة للري، بل كان نظامًا اجتماعيًا يتطلب التعاون والعدل في توزيع المياه. دوّن ياسر هذه العبارة في دفتره؛ فقد أدرك أن بعض المعالم تحمل وراءها تاريخًا من التنظيم والتكافل."],
+["على الساحل","انتقل ياسر بعد ذلك إلى منطقة ساحلية. شاهد الصيادين يستعدون للخروج إلى البحر، ورأى قوارب تعود محمّلة بالأسماك. أخبره أحد الصيادين أن البحر مصدر رزق ومعرفة، لكنه يحتاج إلى احترام؛ فالمحافظة على البيئة البحرية مسؤولية الجميع، والصيد الجائر يهدد التوازن الطبيعي."],
+["التراث ليس صورة","في المساء، زار ياسر سوقًا قديمًا. كانت رائحة اللبان والبخور تعبق في المكان، وتجاورت المحال التي تعرض الحرف اليدوية والمنتجات المحلية. تحدث مع حرفي يصنع قطعًا نحاسية، فأوضح له أن الحرفة تحتاج إلى صبر ومهارة، وأن استمرارها يعتمد على اهتمام الجيل الجديد بها."],
+["ما الذي عاد به؟","عندما عاد ياسر إلى منزله، راجع صوره وملاحظاته. اكتشف أن عُمان ليست مشهدًا طبيعيًا واحدًا؛ فهي جبال وسواحل وواحات وأسواق وذاكرة إنسانية غنية. قرر أن يكون تقريره دعوة إلى زيارة الأماكن باحترام، وعدم ترك المخلفات، ودعم الحرف المحلية، ونقل المعرفة عن التراث إلى الآخرين."]
+],targets:["توزيع المياه عبر الأفلاج يعكس التعاون والعدل.","المحافظة على البيئة البحرية مسؤولية الجميع.","التراث ذاكرة حية تنتقل بين الأجيال."]}
+};
+
+let currentBook=1,currentPage=0,quizIndex=0,quizScore=0,answered=false,sceneIndex=0,sceneTimer=null,targetIndex=0;
+const quizData={
+1:[
+{q:"ماذا وجد سامي تحت المقعد؟",o:["محفظة صغيرة","كتابًا جديدًا","كرة"],a:0,e:"وجد سامي محفظة صغيرة فيها نقود وبطاقة."},
+{q:"لماذا لم يأخذ سامي النقود لنفسه؟",o:["لأنه لا يحب النقود","لأنه تذكّر أن الأمانة حفظ حقوق الآخرين","لأنه لم يجد متجرًا"],a:1,e:"تذكّر سامي أن الأمانة تعني المحافظة على حقوق الآخرين."},
+{q:"ما الفكرة الرئيسة للقصة؟",o:["أهمية شراء القصص","زيارة الحديقة","الأمانة والثقة أهم من المال"],a:2,e:"توضح القصة أن الأمانة تبني الثقة وأنها قيمة لا تُقدّر بالمال."}
+],
+2:[
+{q:"ما المهارة التي كانت تتميز بها مريم؟",o:["البحث العلمي","الرسم والتصميم","إلقاء الشعر"],a:1,e:"كانت مريم تحب الرسم وتصميم الملصقات."},
+{q:"كيف تجاوزت الطالبتان اختلافهما؟",o:["تقاسمتا المهام وفق مهاراتهما","طلبتا إلغاء المشروع","عملت كل واحدة وحدها"],a:0,e:"اتفقتا على الاستفادة من مهارات كل واحدة."},
+{q:"ما الذي تكشفه نهاية القصة عن الصداقة؟",o:["يجب أن يكون الأصدقاء متشابهين","المنافسة أهم من التعاون","الصداقة تقوم على المساندة وتقدير الاختلاف"],a:2,e:"الصداقة لا تتطلب التشابه، بل الاحترام والمساندة."}
+],
+3:[
+{q:"ما الفكرة التي تعلّمها ياسر من حديثه عن الفلج؟",o:["أنه للزينة فقط","أنه نظام يرتبط بالتعاون والعدل في توزيع الماء","أنه يمنع الزراعة"],a:1,e:"أوضح الرجل أن الفلج نظام مائي واجتماعي يقوم على التعاون والعدل."},
+{q:"لماذا وصف الصياد البحر بأنه يحتاج إلى احترام؟",o:["لأن الصيد الجائر يهدد التوازن الطبيعي","لأن القوارب لا تستطيع الإبحار","لأن البحر لا يوفر الغذاء"],a:0,e:"الصيد الجائر يضر بالتوازن البيئي ويهدد الموارد البحرية."},
+{q:"أي استنتاج يعبّر بدقة عن رسالة الرحلة؟",o:["السياحة تعني التقاط الصور فقط","التراث مسؤولية تتطلب المحافظة عليه ونقله للأجيال","البيئة والثقافة لا ترتبطان بحياة الناس"],a:1,e:"تدعو القصة إلى زيارة الأماكن بمسؤولية وحماية التراث والبيئة."}
+]};
+
+let state=JSON.parse(localStorage.getItem("riwaaState")||'{"completed":[],"activities":0,"learned":[],"difficult":[]}');
+function saveState(){localStorage.setItem("riwaaState",JSON.stringify(state))}
+
+function showPage(id){
+  stopSpeaking();
+  stopScenes();
+  document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));
+  document.getElementById(id).classList.add("active");
+  document.querySelectorAll("[data-nav]").forEach(b=>b.classList.toggle("active",b.dataset.nav===id));
+  window.scrollTo({top:0,behavior:"smooth"});
+  if(id==="dashboard")updateDashboard();
+}
+
+function coverHTML(b){
+  return b.img
+    ? `<img class="cover-photo" src="${b.img}" alt="${escapeHTML(b.title)}"><small>من إصدارات رِواء</small><h3>${b.title}</h3><div class="cover-symbol">${b.art}</div><small>حكاية تتعلّم منها</small>`
+    : `<small>من إصدارات رِواء</small><h3>${b.title}</h3><div class="cover-symbol">${b.art}</div><small>حكاية تتعلّم منها</small>`;
+}
+
+function renderBooks(){
+  document.getElementById("bookGrid").innerHTML=Object.entries(books).map(([id,b])=>`<article class="book-card"><div class="cover ${b.class} ${b.img?"has-photo":""}">${coverHTML(b)}</div><span class="tag">${b.level}</span><h3>${b.title}</h3><p>${b.goal}</p><button class="btn dark" onclick="openBook(${id})">اكتشف الكتاب</button></article>`).join("");
+}
+
+function openBook(id){
+  currentBook=id;
+  let b=books[id];
+  const el=document.getElementById("detailCover");
+  el.className="cover "+b.class+(b.img?" has-photo":"");
+  el.innerHTML=coverHTML(b);
+  document.getElementById("detailTitle").textContent=b.title;
+  document.getElementById("detailDesc").textContent=b.desc;
+  document.getElementById("detailLevel").textContent=b.level;
+  document.getElementById("detailSkills").textContent=b.skills;
+  document.getElementById("detailGoal").textContent=b.goal;
+  document.getElementById("detailPages").textContent=b.pages.length+" صفحات";
+  showPage("details");
+}
+
+function startReading(){
+  currentPage=0;
+  targetIndex=0;
+  document.getElementById("readerTitle").textContent=books[currentBook].title;
+  document.getElementById("writingWord").textContent=books[currentBook].word;
+  renderPage();
+  renderTarget();
+  clearCanvas();
+  showPage("reader");
+}
+
+function renderPage(){
+  let p=books[currentBook].pages[currentPage];
+  document.getElementById("readerHeading").textContent=p[0];
+  document.getElementById("readerText").textContent=p[1];
+  document.getElementById("pageNo").textContent="— "+(currentPage+1)+" —";
+  document.getElementById("pageCount").textContent=`الصفحة ${currentPage+1} من ${books[currentBook].pages.length}`;
+}
+
+function nextPage(){
+  stopSpeaking();
+  if(currentPage<books[currentBook].pages.length-1){currentPage++;renderPage()}
+  else{alert("أحسنت! وصلت إلى نهاية الحكاية.")}
+}
+
+function previousPage(){
+  stopSpeaking();
+  if(currentPage>0){currentPage--;renderPage()}
+}
+
+function explainWord(){
+  let w=document.getElementById("wordInput").value.trim();
+  let dict={"أمانة":"حفظ حقوق الآخرين وأداء ما اؤتمن الإنسان عليه.","محفظة":"حافظة صغيرة توضع فيها النقود والبطاقات.","الثقة":"اطمئنان الإنسان إلى صدق شخص أو أمانته.","تعاون":"عمل شخصين أو أكثر معًا لتحقيق هدف.","مساندة":"تقديم العون والدعم لشخص آخر.","موثوقة":"يمكن الاعتماد عليها لصدقها وصحتها.","التراث":"ما ورثه المجتمع من عادات ومعارف ومبانٍ وحرف.","الأفلاج":"قنوات مائية تقليدية تنقل الماء لري المزروعات.","التوازن":"حالة من الانسجام والاستقرار بين عناصر مختلفة."};
+  let d=dict[w]||dict[w.replace(/[ًٌٍَُِّْ]/g,"")];
+  let box=document.getElementById("wordResult");
+  if(!w){box.textContent="اكتب كلمة أولًا.";return}
+  if(d){box.textContent=w+": "+d;if(!state.learned.includes(w))state.learned.push(w)}
+  else{box.textContent="لم أجد شرحًا لهذه الكلمة في المعجم التجريبي. أضفها إلى قائمة المراجعة.";if(!state.difficult.includes(w))state.difficult.push(w)}
+  saveState();
+  updateDashboard();
+}
+
+const canvas=document.getElementById("writingCanvas"),ctx=canvas.getContext("2d");let drawing=false;
+function fitCanvas(){
+  let r=canvas.getBoundingClientRect(),ratio=window.devicePixelRatio||1;
+  let old=canvas.toDataURL();
+  canvas.width=r.width*ratio;
+  canvas.height=r.height*ratio;
+  ctx.setTransform(ratio,0,0,ratio,0,0);
+  ctx.lineWidth=3;
+  ctx.lineCap="round";
+  ctx.strokeStyle="#79552e";
+  if(old!=="data:,"){let img=new Image();img.onload=()=>ctx.drawImage(img,0,0,r.width,r.height);img.src=old}
+}
+function pos(e){let r=canvas.getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top}}
+canvas.addEventListener("pointerdown",e=>{drawing=true;canvas.setPointerCapture(e.pointerId);let p=pos(e);ctx.beginPath();ctx.moveTo(p.x,p.y)});
+canvas.addEventListener("pointermove",e=>{if(!drawing)return;let p=pos(e);ctx.lineTo(p.x,p.y);ctx.stroke()});
+["pointerup","pointercancel"].forEach(x=>canvas.addEventListener(x,()=>drawing=false));
+function clearCanvas(){ctx.clearRect(0,0,canvas.width,canvas.height);document.getElementById("writingResult").textContent="اكتب الكلمة كما تراها."}
+function saveWriting(){let w=books[currentBook].word;if(!state.learned.includes(w))state.learned.push(w);saveState();document.getElementById("writingResult").textContent="أحسنت! تدربت على كتابة «"+w+"». هذا التدريب يدوي ولا يتضمن تقييمًا آليًا للخط.";updateDashboard()}
+
+let fallbackAudio=null;
+function stopSpeaking(){
+  if("speechSynthesis"in window){speechSynthesis.cancel()}
+  if(fallbackAudio){fallbackAudio.pause();fallbackAudio.currentTime=0}
+}
+function pickArabicVoice(){
+  if(!("speechSynthesis"in window))return null;
+  const voices=speechSynthesis.getVoices()||[];
+  return voices.find(v=>v.lang&&v.lang.toLowerCase().startsWith("ar-sa"))||voices.find(v=>v.lang&&v.lang.toLowerCase().startsWith("ar"))||null;
+}
+if("speechSynthesis"in window&&speechSynthesis.onvoiceschanged!==undefined){
+  speechSynthesis.onvoiceschanged=()=>pickArabicVoice();
+}
+function playFallbackTTS(text,onStatus){
+  try{
+    const cleanText=text.trim().slice(0,180);
+    const url=`https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=ar&q=${encodeURIComponent(cleanText)}`;
+    fallbackAudio=new Audio(url);
+    fallbackAudio.onplay=()=>onStatus&&onStatus("🔊 يتم تشغيل النطق عبر البديل الصوتي...");
+    fallbackAudio.onended=()=>onStatus&&onStatus("انتهى الاستماع.");
+    fallbackAudio.onerror=()=>{if(onStatus)onStatus("تعذّر تشغيل الصوت في هذا المتصفح. تأكدي من تفعيل الصوت في الجهاز أو تجربة متصفح Chrome / Edge.")};
+    fallbackAudio.play().catch(()=>{if(onStatus)onStatus("اضغطي مرة أخرى لتشغيل الصوت أو تأكدي من إعدادات الصوت في المتصفح.")});
+  }catch(e){
+    if(onStatus)onStatus("ميزة النطق الصوتي غير متاحة حاليًا على هذا الجهاز.");
+  }
+}
+function speak(text){
+  const statusEl=document.getElementById("voiceStatus");
+  const setStatus=msg=>{if(statusEl)statusEl.textContent=msg};
+  if(!text||!text.trim())return;
+  stopSpeaking();
+  const hasSynth="speechSynthesis"in window&&typeof SpeechSynthesisUtterance!=="undefined";
+  const arabicVoice=hasSynth?pickArabicVoice():null;
+  if(hasSynth&&arabicVoice){
+    const sentences=text.split(/(?<=[.،؛!؟\n])\s*/).map(s=>s.trim()).filter(Boolean);
+    const queue=sentences.length?sentences:[text.trim()];
+    setStatus("🔊 جاري قراءة الجملة بصوت عربي...");
+    queue.forEach((part,idx)=>{
+      const u=new SpeechSynthesisUtterance(part);
+      u.voice=arabicVoice;
+      u.lang=arabicVoice.lang||"ar-SA";
+      u.rate=.85;
+      u.pitch=1;
+      if(idx===0)u.onstart=()=>setStatus("🔊 جاري النطق الآن...");
+      if(idx===queue.length-1)u.onend=()=>setStatus("انتهت القراءة الصوتية.");
+      u.onerror=()=>{if(idx===0)playFallbackTTS(text,setStatus)};
+      speechSynthesis.speak(u);
+    });
+  }else{
+    playFallbackTTS(text,setStatus);
+  }
+}
+
+function speakCurrentPage(){speak(books[currentBook].pages[currentPage][1])}
+function renderTarget(){document.getElementById("voiceTarget").textContent=books[currentBook].targets[targetIndex%books[currentBook].targets.length]}
+function speakTarget(){speak(books[currentBook].targets[targetIndex%books[currentBook].targets.length])}
+function nextTarget(){stopSpeaking();targetIndex=(targetIndex+1)%books[currentBook].targets.length;renderTarget();document.getElementById("voiceResult").textContent="استمع إلى الجملة ثم سجّل قراءتك."}
+function normalize(s){return s.toLowerCase().replace(/[ًٌٍَُِّْـ.,،؛:!?؟]/g,"").replace(/\s+/g," ").trim()}
+
+function recordReading(){
+  stopSpeaking();
+  const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+  let status=document.getElementById("voiceStatus"),result=document.getElementById("voiceResult");
+  if(!SR){status.textContent="متصفحك لا يدعم التعرف على الكلام. جرّب Chrome أو Edge، واسمح باستخدام الميكروفون.";return}
+  let rec=new SR();
+  rec.lang="ar-SA";
+  rec.interimResults=false;
+  rec.maxAlternatives=1;
+  status.textContent="أستمع الآن... اقرأ الجملة بصوت واضح.";
+  result.textContent="";
+  rec.onresult=e=>{
+    let said=e.results[0][0].transcript,target=books[currentBook].targets[targetIndex%books[currentBook].targets.length];
+    let a=normalize(target).split(" "),b=normalize(said).split(" ");
+    let missing=a.filter(w=>!b.includes(w));
+    result.innerHTML=`<strong>النص الذي تعرّف عليه المتصفح:</strong> ${escapeHTML(said)}<br><strong>الكلمات التي لم تظهر في التعرّف:</strong> ${missing.length?missing.map(escapeHTML).join("، "):"لم تظهر كلمات ناقصة في النص المتعرّف عليه."}<br><strong>ملاحظة:</strong> ${missing.length?"أعد الاستماع إلى الجملة وجرّب القراءة مرة أخرى.":"ممتاز! النص المتعرّف عليه قريب من الجملة المطلوبة."}`;
+    status.textContent="انتهت عملية التعرّف. النتيجة نصية وليست حكمًا على دقة مخارج الحروف.";
+  };
+  rec.onerror=()=>status.textContent="تعذّر التعرّف على الصوت. تحقق من إذن الميكروفون واتصال الإنترنت.";
+  try{rec.start()}catch(e){status.textContent="انتظر قليلًا ثم حاول التسجيل مرة أخرى."}
+}
+
+function escapeHTML(s){return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function startVideo(){sceneIndex=0;document.getElementById("videoTitle").textContent=books[currentBook].title;renderScene();showPage("video")}
+function renderScene(){let p=books[currentBook].pages[sceneIndex];let art=[books[currentBook].art,"🌿","✨","🧭","🤝","🌅"][sceneIndex%6];document.getElementById("sceneArt").textContent=art;document.getElementById("sceneTitle").textContent=p[0];document.getElementById("sceneText").textContent=p[1];document.getElementById("playScenes").textContent="▶ تشغيل المشاهد"}
+function nextScene(){if(sceneIndex<books[currentBook].pages.length-1){sceneIndex++;renderScene()}else{stopScenes();document.getElementById("sceneText").textContent+=" — انتهت الحكاية."}}
+function previousScene(){if(sceneIndex>0){sceneIndex--;renderScene()}}
+function stopScenes(){if(sceneTimer)clearInterval(sceneTimer);sceneTimer=null;stopSpeaking();document.getElementById("playScenes").textContent="▶ تشغيل المشاهد"}
+function playScenes(){if(sceneTimer){stopScenes();return}document.getElementById("playScenes").textContent="Ⅱ إيقاف مؤقت";speak(books[currentBook].pages[sceneIndex][1]);sceneTimer=setInterval(()=>{if(sceneIndex>=books[currentBook].pages.length-1){stopScenes();return}sceneIndex++;renderScene();speak(books[currentBook].pages[sceneIndex][1])},8500)}
+function startQuiz(){quizIndex=0;quizScore=0;answered=false;renderQuestion();showPage("activity")}
+function renderQuestion(){let qs=quizData[currentBook];let q=qs[quizIndex];document.getElementById("quizLevel").textContent="مستوى الأسئلة: "+books[currentBook].level+" — السؤال "+(quizIndex+1)+" من "+qs.length;document.getElementById("quizQuestion").textContent=q.q;document.getElementById("quizCharacter").textContent=currentBook==1?"🧒🏻":currentBook==2?"👩🏻‍🤝‍👩🏼":"🧑🏻‍🎓";document.getElementById("quizFeedback").textContent="";document.getElementById("nextQuestion").disabled=true;document.getElementById("nextQuestion").textContent=quizIndex===qs.length-1?"إنهاء التحدي":"السؤال التالي";document.getElementById("quizProgress").textContent="اختر إجابة واحدة. ستحصل على توضيح بعد الاختيار.";document.getElementById("quizChoices").innerHTML=q.o.map((v,i)=>`<button class="choice" onclick="checkAnswer(${i})">${v}</button>`).join("");answered=false}
+function checkAnswer(i){if(answered)return;answered=true;let q=quizData[currentBook][quizIndex],buttons=[...document.querySelectorAll(".choice")];buttons.forEach((b,n)=>{b.disabled=true;if(n===q.a)b.classList.add("correct");if(n===i&&i!==q.a)b.classList.add("wrong")});let good=i===q.a;if(good)quizScore++;document.getElementById("quizFeedback").textContent=(good?"إجابة صحيحة! أحسنت. ":"ليست الإجابة الصحيحة. ")+q.e;document.getElementById("nextQuestion").disabled=false}
+function nextQuestion(){if(!answered)return;if(quizIndex<quizData[currentBook].length-1){quizIndex++;renderQuestion()}else{state.activities++;saveState();document.getElementById("quizQuestion").textContent=`انتهى التحدي! نتيجتك ${quizScore} من ${quizData[currentBook].length}.`;document.getElementById("quizChoices").innerHTML="";document.getElementById("quizFeedback").textContent=quizScore===3?"رائع! فهمت تفاصيل القصة وأفكارها.":"أحسنت المحاولة! يمكنك العودة إلى القصة ومراجعة الإجابات.";document.getElementById("nextQuestion").disabled=true;document.getElementById("quizProgress").textContent="يمكنك مراجعة القصة أو الانتقال إلى إنجازاتك.";updateDashboard()}}
+function finishBook(){if(!state.completed.includes(currentBook))state.completed.push(currentBook);saveState();document.getElementById("motivation").textContent="أحسنت! أنهيت حكاية «"+books[currentBook].title+"». كل قصة تضيف إلى لغتك معنى جديدًا.";updateDashboard();showPage("dashboard")}
+function updateDashboard(){document.getElementById("completedBooks").textContent=state.completed.length;document.getElementById("completedActivities").textContent=state.activities;document.getElementById("learnedCount").textContent=state.learned.length;let pct=Math.round(state.completed.length/Object.keys(books).length*100);document.getElementById("progressFill").style.width=pct+"%";document.getElementById("progressText").textContent=pct+"% من رحلتك التعليمية";document.getElementById("learnedWords").innerHTML=state.learned.length?state.learned.map(w=>`<span class="chip">${escapeHTML(w)}</span>`).join(""):"لم تسجل كلمات بعد.";document.getElementById("difficultWords").innerHTML=state.difficult.length?state.difficult.map(w=>`<span class="chip">${escapeHTML(w)}</span>`).join(""):"لا توجد كلمات للمراجعة."}
+
+renderBooks();
+updateDashboard();
+fitCanvas();
+window.addEventListener("resize",fitCanvas);
+</script>
+</body>
+</html>
